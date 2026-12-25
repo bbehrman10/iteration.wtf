@@ -1,0 +1,10 @@
+.DS_Store
+._*
+node_modules/
+.env*
+*.pkg
+*.mov
+*.mp4
+*.zip
+*.pem
+*.key
