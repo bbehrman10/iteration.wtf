@@ -6,6 +6,14 @@
   const asset = path => new URL(path, base).href;
   const repo = 'https://github.com/bbehrman10/Iteration-Audio';
   const library = document.body.dataset.view === 'audio';
+  const local = location.protocol === 'file:';
+  if (local) {
+    document.querySelectorAll('a[href$="/"]').forEach(a => {
+      if (a.protocol === 'file:') a.href += 'index.html';
+    });
+  }
+  bindDialog($('why'), document.querySelector('[data-why]'));
+  if (document.body.dataset.view === 'install') return;
   const player = $('sound');
   const canvas = $('wave');
   const ctx = canvas.getContext('2d');
@@ -165,8 +173,8 @@
       if (e.clientX < box.left || e.clientX > box.right || e.clientY < box.top || e.clientY > box.bottom) dialog.close();
     });
   }
-  bindDialog($('why'), document.querySelector('[data-why]'));
   if (library) {
+    $('count').textContent = tracks.length + ' plug-ins';
     tracks.forEach((track, n) => {
       const row = document.createElement('div');
       row.className = 'row';
@@ -200,7 +208,7 @@
     ['Warp12', 'ReverseLift', 'GrainOrbit'].forEach(id => {
       const item = tracks.find(t => t.id === id);
       const link = document.createElement('a');
-      link.href = './audio/#' + item.id;
+      link.href = (local ? './audio/index.html#' : './audio/#') + item.id;
       link.innerHTML = '<img src="' + asset('editors/' + id + '.webp') + '" loading="lazy" alt=""><h3>' + item.name + '</h3><span>' + item.type + '</span>';
       $('teasers').append(link);
     });

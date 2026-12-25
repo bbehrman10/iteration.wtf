@@ -3,6 +3,7 @@
 node_modules/
 .env*
 *.pkg
+!/downloads/Iteration-Mac.pkg
 *.mov
 *.mp4
 *.zip

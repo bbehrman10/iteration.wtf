@@ -181,3 +181,40 @@ nav .repo svg{width:12px}.screenname{font-size:9cqw}.display .mono{font-size:2.6
 .indexnum{font-size:10px}.row{gap:3px}.buildside .action{font-size:13px}.buildside small{font-size:11px}.buildside{gap:10px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Mac installation */
+.install .compat{font-size:16px;text-align:right;line-height:1.45;color:var(--muted)}
+.install-grid{display:grid;grid-template-columns:.78fr 1.22fr;border-top:1px solid var(--hair);gap:9%;padding:54px 0 0}
+.method h2{margin:22px 0;font-size:clamp(40px,4.25vw,63px)}
+.method p,.steps p{font-size:18px;color:#40413b;line-height:1.48}
+.method .action{margin-top:27px}
+.steps,.steps article>div{min-width:0}
+.steps article{display:grid;grid-template-columns:44px 1fr;gap:3%;align-items:start}
+.steps article+article{padding-top:33px;border-top:1px solid var(--hair);margin-top:33px}
+.steps article>.mono{display:grid;place-items:center;color:#171810;background:var(--accent);width:36px;height:36px;border-radius:50%;font-weight:600;font-size:14px}
+.steps h3{font-size:30px;letter-spacing:-.055em;line-height:1.15;margin:0 0 11px}
+.steps p{font-size:17px}
+@media(max-width:900px){
+ .install-grid{grid-template-columns:1fr;gap:39px;padding-top:38px}
+ .method h2{margin:15px 0}.method p,.steps p{font-size:16px}
+}
+@media(max-width:760px){
+ .top nav{gap:4vw}.top nav .repo{display:none}
+ .install .compat{font-size:14px;text-align:left}.install .compat br{display:none}
+ .install .compat br+span{margin-left:12px}
+ .install .audio-head{gap:12px}.steps article{grid-template-columns:29px 1fr;gap:11px}
+ .steps h3{font-size:24px}.steps article>.mono{font-size:12px;width:28px;height:28px}
+ .method h2{font-size:38px}
+}
+@media(max-width:355px){
+ .top nav{gap:10px;font-size:12px}.logo{font-size:19px}
+}
+
+.hero-actions{display:flex;align-items:center;gap:24px;flex-wrap:wrap;margin-top:30px}
+.hero-actions .action{margin:0}
+.hero-actions .line-link{font-size:15px}
+.release-state{display:block;font-size:13px;letter-spacing:-.01em;color:var(--muted);margin-top:12px}
+@media(max-width:480px){
+ .hero-actions{gap:15px;margin-top:23px}.hero-actions .action{font-size:14px;padding:11px 14px;gap:10px}
+ .hero-actions .line-link{font-size:14px;gap:6px}.release-state{font-size:12px}
+}
