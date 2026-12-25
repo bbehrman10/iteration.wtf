@@ -218,3 +218,29 @@ nav .repo svg{width:12px}.screenname{font-size:9cqw}.display .mono{font-size:2.6
  .hero-actions{gap:15px;margin-top:23px}.hero-actions .action{font-size:14px;padding:11px 14px;gap:10px}
  .hero-actions .line-link{font-size:14px;gap:6px}.release-state{font-size:12px}
 }
+
+/* Download status and the Mac beta guide */
+.beta-info{display:grid;gap:5px;font-size:14px;color:var(--muted);line-height:1.4}
+.hero .beta-info{margin-top:15px}
+.beta-info a,.help-link,.caution a{color:var(--ink);font-weight:500;text-decoration:underline;text-underline-offset:3px}
+.beta-info a:hover,.help-link:hover,.caution a:hover,.release-state:hover{color:#b73202}
+.hero .beta-info a,.help-link{width:fit-content}
+.buildside .beta-info{min-width:0}
+.help-link{display:block;font-size:15px;margin-top:17px;line-height:1.5}
+.beta-help{scroll-margin-top:28px;display:grid;grid-template-columns:.78fr 1.22fr;gap:9%;border-top:1px solid var(--hair);margin-top:66px;padding-top:54px;outline:none}
+.beta-help .method h2{font-size:clamp(36px,3.65vw,56px)}
+.caution{border-left:3px solid var(--accent);padding-left:15px;margin-top:29px;font-size:15px;line-height:1.5;color:var(--muted)}
+.file-check{margin-top:24px}
+.method .check-result{font-size:14px;line-height:1.4;color:var(--muted);margin-top:10px;max-width:345px;overflow-wrap:anywhere}
+.check-result[data-status="same"]{color:#1f5933}
+.check-result[data-status="different"]{color:#982800;font-weight:600}
+@media(max-width:900px){
+ .beta-help{grid-template-columns:1fr;gap:32px;margin-top:40px;padding-top:34px;scroll-margin-top:12px}
+ .beta-help .method h2{font-size:38px}
+}
+@media(max-width:760px){
+ .hero .beta-info{font-size:13px;gap:3px}
+ .audio-head .buildside{flex-direction:column;align-items:flex-start;gap:10px}
+ .buildside .beta-info{font-size:13px;max-width:none;gap:3px}
+ .buildside .action{font-size:15px}
+}

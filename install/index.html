@@ -6,8 +6,9 @@
 <meta name="theme-color" content="#f7f6f1"><meta property="og:title" content="Install Iteration Audio on Mac"><meta property="og:description" content="Explore a growing collection of free VST3 plug-ins for Mac. Try a reverse reverb, a kick designer, a granular effect and more. No sign-up or activation key."><meta property="og:type" content="website">
 <meta property="og:image" content="https://iteration.wtf/assets/preview.jpg"><meta property="og:image:alt" content="Make music. Keep your money. The Iteration demo player with Warp 12 selected."><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="../assets/mark.svg">
-<link rel="stylesheet" href="../assets/style.css">
-<script defer src="../assets/app.js"></script>
+<link rel="stylesheet" href="../assets/style.css?guide=1">
+<script defer src="../assets/app.js?guide=1"></script>
+<script defer src="../assets/check-download.js"></script>
 </head>
 <body data-view="install">
 <a class="skip" href="#main">Skip to content</a>
@@ -21,9 +22,9 @@
     <section class="method">
       <div class="eyebrow mono"><i></i> Unsigned beta · 26 MB</div>
       <h2>one package<span>.</span><br>your pick<span>.</span></h2>
-      <p>One download includes the whole VST3 collection. This beta is unsigned and hasn’t been notarized by Apple. If macOS blocks it, keep your security settings on and wait for the signed version.</p>
-      <a class="action download" download="Iteration-Mac.pkg" href="../downloads/Iteration-Mac.pkg">Download for Mac <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a>
-      <a class="release-state" href="../downloads/SHA256SUMS.txt">Version 1.2.1 · SHA-256 checksum ↗</a>
+      <p>A signed installer is coming. This beta includes the full collection. It’s unsigned and Apple hasn’t notarized it, so macOS may block it.</p>
+      <a class="action download" download="Iteration-Mac.pkg" href="../downloads/Iteration-Mac.pkg">Download Mac beta <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a>
+      <a class="help-link" href="#blocked">Mac blocked it? Here’s the workaround ↓</a>
     </section>
     <section class="steps" aria-label="How installation works">
       <article><span class="mono">01</span><div><h3>Open the installer</h3>
@@ -32,6 +33,28 @@
       <article><span class="mono">03</span><div><h3>Open your DAW</h3><p>In Ableton Live, open Plug-Ins and search by name. Group by vendor to see the whole collection under <b>Iteration</b>.</p></div></article>
     </section>
   </div>
+  <section class="beta-help" id="blocked" aria-labelledby="blocked-title" tabindex="-1">
+   <div class="method">
+    <div class="eyebrow mono"><i></i> Mac beta &nbsp; / &nbsp; 1.2.1</div>
+    <h2 id="blocked-title">mac blocked it<span>?</span></h2>
+    <p>Use these steps only if Apple says it <b>couldn’t verify</b> the installer and you trust your copy from iteration.wtf. You can also wait for the signed version.</p>
+    <div class="file-check" hidden>
+     <input type="file" id="package-file" accept=".pkg" hidden>
+     <button type="button" class="line-link" id="check-package">Check my download <span aria-hidden="true">↑</span></button>
+     <p class="check-result" role="status" id="check-result">Choose the .pkg to compare it with this release. Your file stays on your Mac.</p>
+    </div>
+    <a class="release-state" href="../downloads/SHA256SUMS.txt">SHA-256 checksum ↗</a>
+   </div>
+   <div class="steps">
+    <article><span class="mono">01</span><div><h3>Try opening it once</h3>
+     <p>Double-click <b>Iteration-Mac.pkg</b> in Downloads. If the verification alert appears, click <b>Done</b>.</p></div></article>
+    <article><span class="mono">02</span><div><h3>Find the blocked installer</h3>
+     <p>Open the Apple menu → <b>System Settings</b> → <b>Privacy &amp; Security</b>. Scroll to <b>Security</b> and look for the name of the package you just opened.</p></div></article>
+    <article><span class="mono">03</span><div><h3>Approve that file</h3>
+     <p>Click <b>Open Anyway</b> next to that package. Confirm when prompted, then follow the installer. Leave your other security settings as they are.</p></div></article>
+    <aside class="caution">If macOS says the file is damaged or will harm your Mac, stop. If the button is missing or a plug-in is blocked, wait for the signed release. <a href="https://support.apple.com/en-us/102445" rel="noopener noreferrer" target="_blank">Apple’s guide ↗</a></aside>
+   </div>
+  </section>
   <section class="source-note"><div><h2>missing a plug-in<span>?</span></h2><p>In Live, open Settings → Plug-Ins, enable Use VST3 Plug-In System Folders, then click Rescan.</p></div><a class="line-link" href="https://github.com/bbehrman10/Iteration-Audio/blob/main/docs/Install.md#find-or-remove-a-plug-in">Find or remove a plug-in <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></section>
 </main><footer class="wrap mono"><a href="../" class="minilogo"><svg class="brand-icon" viewBox="0 0 51 30" aria-hidden="true"><path d="M0 29 13 1H22L9 29ZM14 29 27 1H36L23 29Z" fill="currentColor"/><path d="M28 29 41 1H50L37 29Z" fill="#ff5019"/></svg> iteration.wtf</a><span>© Iteration 2026</span><a href="https://github.com/bbehrman10/Iteration-Audio">Plug-in source <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></footer>
 <dialog id="why" aria-labelledby="whytitle"><button id="close" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg></button>

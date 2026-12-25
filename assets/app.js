@@ -8,8 +8,8 @@
   const library = document.body.dataset.view === 'audio';
   const local = location.protocol === 'file:';
   if (local) {
-    document.querySelectorAll('a[href$="/"]').forEach(a => {
-      if (a.protocol === 'file:') a.href += 'index.html';
+    document.querySelectorAll('a[href]').forEach(a => {
+      if (a.protocol === 'file:' && a.pathname.endsWith('/')) a.pathname += 'index.html';
     });
   }
   bindDialog($('why'), document.querySelector('[data-why]'));
